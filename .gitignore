@@ -1,0 +1,6 @@
+node_modules/
+data/users.json
+data/expenses.json
+.env
+.DS_Store
+*.log

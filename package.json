@@ -1,0 +1,23 @@
+{
+  "name": "spendwise",
+  "version": "2.0.0",
+  "description": "Full-stack expense tracker with user authentication and per-user data persistence",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": ["expense-tracker", "nodejs", "authentication", "full-stack", "finance"],
+  "author": "Anvita Mishra",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "connect-sqlite3": "^0.9.13",
+    "express": "^4.18.2",
+    "express-session": "^1.17.3",
+    "uuid": "^9.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
